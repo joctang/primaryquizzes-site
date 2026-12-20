@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 310" font-family="Arial, sans-serif">
+<rect width="320" height="310" fill="#ffffff"/>
+<rect x="40" y="40" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="40" y="74" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="40" y="108" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="40" y="142" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="40" y="176" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="40" y="210" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="74" y="40" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="74" y="74" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="74" y="108" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="74" y="142" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="74" y="176" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="74" y="210" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="108" y="40" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="108" y="74" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="108" y="108" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="108" y="142" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="108" y="176" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="108" y="210" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="142" y="40" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="142" y="74" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="142" y="108" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="142" y="142" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="142" y="176" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="142" y="210" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="176" y="40" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="176" y="74" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="176" y="108" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="176" y="142" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="176" y="176" width="34" height="34" fill="#e8d9c3" stroke="#333" stroke-width="1.2"/>
+<rect x="176" y="210" width="34" height="34" fill="#e8d9c3" stroke="#333" stroke-width="1.2"/>
+<rect x="210" y="40" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="210" y="74" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="210" y="108" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="210" y="142" width="34" height="34" fill="#d7a86e" stroke="#333" stroke-width="1.2"/>
+<rect x="210" y="176" width="34" height="34" fill="#e8d9c3" stroke="#333" stroke-width="1.2"/>
+<rect x="210" y="210" width="34" height="34" fill="#e8d9c3" stroke="#333" stroke-width="1.2"/>
+<rect x="176" y="176" width="68" height="68" fill="#7ec850" stroke="#333" stroke-width="2"/>
+<text x="142" y="278" font-size="19" text-anchor="middle" fill="#222">deck: 6 m by 6 m</text>
+<text x="210" y="205" font-size="15" text-anchor="middle" fill="#123">Planter</text><text x="210" y="225" font-size="13" text-anchor="middle" fill="#123">2 m × 2 m</text>
+</svg>

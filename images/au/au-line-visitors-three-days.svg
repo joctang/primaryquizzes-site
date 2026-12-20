@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="Arial, Helvetica, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <line x1="80" y1="330.0" x2="610" y2="330.0" stroke="#cccccc" stroke-width="1"/>
+  <line x1="80" y1="273.0" x2="610" y2="273.0" stroke="#cccccc" stroke-width="1"/>
+  <line x1="80" y1="216.0" x2="610" y2="216.0" stroke="#cccccc" stroke-width="1"/>
+  <line x1="80" y1="159.0" x2="610" y2="159.0" stroke="#cccccc" stroke-width="1"/>
+  <line x1="80" y1="102.0" x2="610" y2="102.0" stroke="#cccccc" stroke-width="1"/>
+  <line x1="80" y1="45.0" x2="610" y2="45.0" stroke="#cccccc" stroke-width="1"/>
+  <text x="72" y="334.0" font-size="12" fill="#333333" text-anchor="end">90</text>
+  <text x="72" y="277.0" font-size="12" fill="#333333" text-anchor="end">95</text>
+  <text x="72" y="220.0" font-size="12" fill="#333333" text-anchor="end">100</text>
+  <text x="72" y="163.0" font-size="12" fill="#333333" text-anchor="end">105</text>
+  <text x="72" y="106.0" font-size="12" fill="#333333" text-anchor="end">110</text>
+  <text x="72" y="49.0" font-size="12" fill="#333333" text-anchor="end">115</text>
+  <line x1="80" y1="45" x2="80" y2="330" stroke="#cccccc" stroke-width="2"/>
+  <line x1="80" y1="330" x2="610" y2="330" stroke="#cccccc" stroke-width="2"/>
+  <text x="24" y="187.5" font-size="13" fill="#333333" text-anchor="middle" transform="rotate(-90 24 187.5)">Visitors</text>
+  <text x="168.3" y="354" font-size="13" fill="#333333" text-anchor="middle">Monday</text>
+  <text x="345.0" y="354" font-size="13" fill="#333333" text-anchor="middle">Tuesday</text>
+  <text x="521.7" y="354" font-size="13" fill="#333333" text-anchor="middle">Wednesday</text>
+  <polyline points="168.3,216.0 345.0,159.0 521.7,102.0" fill="none" stroke="#4e79a7" stroke-width="2.5"/>
+  <circle cx="168.3" cy="216.0" r="4.5" fill="#4e79a7" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="345.0" cy="159.0" r="4.5" fill="#4e79a7" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="521.7" cy="102.0" r="4.5" fill="#4e79a7" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

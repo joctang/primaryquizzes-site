@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Arial, sans-serif">
+<rect width="640" height="440" fill="#ffffff"/>
+<text x="320.0" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1a1a2e">Practice time and average scores</text>
+<line x1="90" y1="360" x2="550" y2="360" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="60" x2="90" y2="360" stroke="#333" stroke-width="2"/>
+<text x="320.0" y="406" font-size="17" text-anchor="middle" fill="#555">Weekly practice (hours)</text>
+<text x="40" y="210.0" font-size="17" text-anchor="middle" fill="#555" transform="rotate(-90 40 210.0)">Average score</text>
+<polyline points="90.0,322.5 182.0,277.5 274.0,210.0 366.0,187.5 458.0,127.5 550.0,90.0" fill="none" stroke="#2e6fd8" stroke-width="4"/>
+<circle cx="90.0" cy="322.5" r="6" fill="#c0392b"/>
+<text x="90.0" y="382" font-size="15" text-anchor="middle" fill="#222">1</text>
+<text x="90.0" y="310.5" font-size="14" text-anchor="middle" fill="#555">40</text>
+<circle cx="182.0" cy="277.5" r="6" fill="#c0392b"/>
+<text x="182.0" y="382" font-size="15" text-anchor="middle" fill="#222">2</text>
+<text x="182.0" y="265.5" font-size="14" text-anchor="middle" fill="#555">46</text>
+<circle cx="274.0" cy="210.0" r="6" fill="#c0392b"/>
+<text x="274.0" y="382" font-size="15" text-anchor="middle" fill="#222">3</text>
+<text x="274.0" y="198.0" font-size="14" text-anchor="middle" fill="#555">55</text>
+<circle cx="366.0" cy="187.5" r="6" fill="#c0392b"/>
+<text x="366.0" y="382" font-size="15" text-anchor="middle" fill="#222">4</text>
+<text x="366.0" y="175.5" font-size="14" text-anchor="middle" fill="#555">58</text>
+<circle cx="458.0" cy="127.5" r="6" fill="#c0392b"/>
+<text x="458.0" y="382" font-size="15" text-anchor="middle" fill="#222">5</text>
+<text x="458.0" y="115.5" font-size="14" text-anchor="middle" fill="#555">66</text>
+<circle cx="550.0" cy="90.0" r="6" fill="#c0392b"/>
+<text x="550.0" y="382" font-size="15" text-anchor="middle" fill="#222">6</text>
+<text x="550.0" y="78.0" font-size="14" text-anchor="middle" fill="#555">71</text>
+</svg>

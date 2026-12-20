@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" font-family="Arial, sans-serif">
+<rect width="680" height="440" fill="#ffffff"/>
+<text x="340.0" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#1a1a2e">Lunch choices</text>
+<line x1="70" y1="360" x2="660" y2="360" stroke="#333" stroke-width="2"/>
+<line x1="70" y1="80" x2="70" y2="360" stroke="#333" stroke-width="2"/>
+<text x="70" y="72" font-size="15" fill="#555">students</text>
+<rect x="110" y="100.0" width="95" height="260.0" fill="#4472c4"/>
+<text x="157.5" y="90.0" font-size="20" text-anchor="middle" fill="#222">8</text>
+<text x="157.5" y="386" font-size="18" text-anchor="middle" fill="#222">Sandwiches</text>
+<rect x="245" y="197.5" width="95" height="162.5" fill="#ed7d31"/>
+<text x="292.5" y="187.5" font-size="20" text-anchor="middle" fill="#222">5</text>
+<text x="292.5" y="386" font-size="18" text-anchor="middle" fill="#222">Salad</text>
+<rect x="380" y="262.5" width="95" height="97.5" fill="#70ad47"/>
+<text x="427.5" y="252.5" font-size="20" text-anchor="middle" fill="#222">3</text>
+<text x="427.5" y="386" font-size="18" text-anchor="middle" fill="#222">Sushi</text>
+</svg>

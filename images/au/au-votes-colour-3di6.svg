@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" font-family="Arial, sans-serif">
+<rect width="680" height="440" fill="#ffffff"/>
+<text x="340.0" y="42" font-size="24" font-weight="bold" text-anchor="middle" fill="#1a1a2e">Votes for a class colour</text>
+<line x1="70" y1="360" x2="660" y2="360" stroke="#333" stroke-width="2"/>
+<line x1="70" y1="80" x2="70" y2="360" stroke="#333" stroke-width="2"/>
+<text x="70" y="72" font-size="15" fill="#555">votes</text>
+<rect x="110" y="100.0" width="95" height="260.0" fill="#c43131"/>
+<text x="157.5" y="90.0" font-size="20" text-anchor="middle" fill="#222">5</text>
+<text x="157.5" y="386" font-size="18" text-anchor="middle" fill="#222">Red</text>
+<rect x="245" y="256.0" width="95" height="104.0" fill="#306dc4"/>
+<text x="292.5" y="246.0" font-size="20" text-anchor="middle" fill="#222">2</text>
+<text x="292.5" y="386" font-size="18" text-anchor="middle" fill="#222">Blue</text>
+<rect x="380" y="152.0" width="95" height="208.0" fill="#70ad47"/>
+<text x="427.5" y="142.0" font-size="20" text-anchor="middle" fill="#222">4</text>
+<text x="427.5" y="386" font-size="18" text-anchor="middle" fill="#222">Green</text>
+</svg>

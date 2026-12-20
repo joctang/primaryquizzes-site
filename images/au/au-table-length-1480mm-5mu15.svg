@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Arial, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<rect x="80" y="120" width="480" height="26" fill="#b98a5a" stroke="#6b4a2a" stroke-width="3"/>
+<rect x="110" y="146" width="20" height="110" fill="#8a6034"/>
+<rect x="510" y="146" width="20" height="110" fill="#8a6034"/>
+<line x1="80" y1="90" x2="560" y2="90" stroke="#333" stroke-width="2"/>
+<line x1="80" y1="80" x2="80" y2="100" stroke="#333" stroke-width="2"/>
+<line x1="560" y1="80" x2="560" y2="100" stroke="#333" stroke-width="2"/>
+<text x="320" y="72" font-size="22" text-anchor="middle" fill="#222">1,480 mm</text>
+<text x="320" y="215" font-size="18" text-anchor="middle" fill="#555">Classroom table (side view)</text>
+</svg>
