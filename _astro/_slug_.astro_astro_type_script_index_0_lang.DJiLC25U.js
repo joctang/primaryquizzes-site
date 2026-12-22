@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-result-ad]`);document.addEventListener(`pq:quiz-finished`,()=>{e&&(e.hidden=!1)});
